@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Burhan Mujahid — Technology & Operations Lead</title>
+  <meta name="description" content="Technology & Operations Lead specializing in project delivery, agile, HR systems, workflow automation, and consulting. Remote-first and open to management or advisory roles." />
+  <meta property="og:title" content="Muhammad Burhan Mujahid — Technology & Operations Lead" />
+  <meta property="og:description" content="Project Delivery & People Ops leader | Agile, Automation, HRIS, CI/CD. Remote-first consulting and leadership." />
+  <meta property="og:type" content="website" />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg: #0b0f1a;
+      --bg-2:#0f1526;
+      --card: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.12);
+      --text:#e6ecff;
+      --muted:#a9b2c7;
+      --brand:#7c8cff;
+      --brand-2:#2ee6a6;
+      --accent:#ffb86b;
+      --shadow: 0 10px 30px rgba(0,0,0,0.4);
+      --radius: 16px;
+      --glass: saturate(140%) blur(8px);
+      --maxw: 1120px;
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#f7f9ff;
+        --bg-2:#eef3ff;
+        --card: rgba(255,255,255,0.8);
+        --border: rgba(20,20,40,0.08);
+        --text:#1a2040;
+        --muted:#4a5270;
+        --shadow: 0 10px 24px rgba(30,50,120,0.15);
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background: radial-gradient(1200px 800px at 10% -10%, #16204a 0%, transparent 60%),
+                  radial-gradient(1200px 800px at 110% 10%, #1a3a4a 0%, transparent 60%),
+                  linear-gradient(180deg,var(--bg),var(--bg-2));
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{width:100%;max-width:var(--maxw);margin-inline:auto;padding:0 20px}
+    .nav{
+      position:sticky;top:0;z-index:50;backdrop-filter:var(--glass);
+      background:linear-gradient(180deg, rgba(10,14,28,0.8), rgba(10,14,28,0.4));
+      border-bottom:1px solid var(--border);
+    }
+    .nav-inner{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      padding:14px 0;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      color:#0b0f1a;font-weight:800;box-shadow:var(--shadow)
+    }
+    .brand h1{font-family:Poppins,Inter,sans-serif;font-size:18px;margin:0}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+    .nav-links a{color:var(--text);opacity:0.85;font-weight:600}
+    .nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;border:1px solid var(--border);
+      background:var(--card);backdrop-filter:var(--glass);color:var(--text);
+      padding:10px 14px;border-radius:12px;font-weight:700;transition:transform .15s ease, background .2s ease;
+      box-shadow:var(--shadow)
+    }
+    .btn:hover{transform:translateY(-2px);text-decoration:none;background:rgba(255,255,255,0.1)}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;color:#0b0f1a}
+    .toggle{cursor:pointer}
+    /* Hero */
+    .hero{padding:64px 0 24px}
+    .hero-grid{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center
+    }
+    @media (max-width: 880px){.hero-grid{grid-template-columns:1fr}}
+    .card{
+      border:1px solid var(--border);background:var(--card);backdrop-filter:var(--glass);
+      border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)
+    }
+    .badge{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:12px;
+      background:rgba(124,140,255,0.15);color:#cdd3ff;border:1px solid rgba(124,140,255,0.3);
+      padding:8px 10px;border-radius:999px;margin-bottom:14px}
+    .title{font-family:Poppins,Inter,sans-serif;font-weight:800;font-size:42px;line-height:1.15;margin:8px 0 6px}
+    @media (max-width:540px){.title{font-size:32px}}
+    .subtitle{color:var(--muted);font-size:16px;margin:10px 0 18px}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+    .chip{
+      border:1px solid var(--border);padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.06);
+      font-weight:600;font-size:12px;color:var(--text)
+    }
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+    @media (max-width:540px){.metrics{grid-template-columns:1fr 1fr}}
+    .metric{border:1px solid var(--border);border-radius:14px;padding:14px;background:rgba(255,255,255,0.05)}
+    .metric .num{font-weight:800;font-size:26px}
+    .metric .label{color:var(--muted);font-size:12px}
+    /* Sections */
+    section{padding:42px 0}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .section-title h2{font-family:Poppins,Inter,sans-serif;font-size:26px;margin:0}
+    .grid{display:grid;gap:14px}
+    .grid-2{grid-template-columns:1fr 1fr}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    @media (max-width: 880px){.grid-2,.grid-3{grid-template-columns:1fr}}
+    .list{display:grid;gap:10px;margin:0;padding:0}
+    .list li{list-style:none;padding-left:0}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.06);font-weight:600}
+    .emph{color:var(--brand-2);font-weight:800}
+    .muted{color:var(--muted)}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:12px;padding:2px 6px;border-radius:6px;background:rgba(0,0,0,0.25);border:1px solid var(--border)}
+    /* Timeline */
+    .timeline{position:relative;padding-left:18px}
+    .timeline:before{
+      content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg, var(--brand), transparent)
+    }
+    .tl-item{position:relative;padding:14px 14px 14px 18px;border:1px solid var(--border);border-radius:14px;background:rgba(255,255,255,0.05);margin:10px 0}
+    .tl-item:before{
+      content:"";position:absolute;left:-3px;top:18px;width:10px;height:10px;border-radius:50%;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 0 0 3px rgba(124,140,255,0.25)
+    }
+    .tl-meta{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-bottom:6px}
+    .tl-role{font-weight:800}
+    /* Cards */
+    .service{display:flex;gap:12px}
+    .icon{
+      width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:0 0 auto;
+      background:linear-gradient(135deg, rgba(124,140,255,0.3), rgba(46,230,166,0.3));border:1px solid var(--border)
+    }
+    .case{display:flex;flex-direction:column;gap:8px}
+    .case .impact{font-weight:700}
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+    @media (max-width: 880px){.contact-grid{grid-template-columns:1fr}}
+    .form input,.form textarea{
+      width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);
+      background:rgba(255,255,255,0.06);color:var(--text);font:inherit
+    }
+    .form textarea{min-height:120px;resize:vertical}
+    footer{padding:28px 0;color:var(--muted)}
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s ease, transform .5s ease}
+    .reveal.in{opacity:1;transform:none}
+    /* Utility */
+    .row{display:flex;gap:8px;flex-wrap:wrap}
+    .right{justify-content:flex-end}
+    .space{height:8px}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Muhammad Burhan Mujahid",
+    "jobTitle":"Technology & Operations Lead",
+    "email":"mailto:burhanmujahid552@gmail.com",
+    "telephone":"+923099802459",
+    "url":"https://www.linkedin.com/in/burhan-mujahid552/",
+    "sameAs":["https://www.linkedin.com/in/burhan-mujahid552/"],
+    "worksFor":[{"@type":"Organization","name":"CodeTrail Innovations"}],
+    "knowsAbout":["Project Delivery","Agile","HRIS","Workflow Automation","CI/CD","People Operations","Flutter","React/Node.js","Firebase","REST APIs"]
+  }
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo">BM</div>
+        <h1>M. Burhan Mujahid</h1>
+      </div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Expertise</a>
+        <a href="#journey">Journey</a>
+        <a href="#cases">Case Studies</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="mailto:burhanmujahid552@gmail.com?subject=Consulting%20or%20Leadership%20Inquiry">Let’s talk</a>
+        <button class="" id="themeToggle" aria-label="Toggle theme"></button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="card reveal">
+        <div class="badge">Remote-first • Consulting & Management</div>
+        <h2 class="title">Technology & Operations Lead</h2>
+        <p class="subtitle">I streamline project delivery, scale teams, and align execution with strategy across engineering and people ops. Open to remote consulting and leadership.</p>
+        <div class="chips">
+          <span class="chip">Agile/Scrum</span>
+          <span class="chip">CI/CD</span>
+          <span class="chip">HRIS & Automation</span>
+          <span class="chip">PMO</span>
+          <span class="chip">Stakeholder Leadership</span>
+        </div>
+        <div class="row">
+          <a class="btn primary" href="mailto:burhanmujahid552@gmail.com?subject=Project%20Discovery%20Call&body=Hi%20Burhan%2C%20let%E2%80%99s%20discuss%20...">Book a discovery call</a>
+          <a class="btn" href="https://www.linkedin.com/in/burhan-mujahid552/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="tel:+923099802459">Call</a>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <div class="num" data-count="30">0%</div>
+            <div class="label">Sprint velocity ↑</div>
+          </div>
+          <div class="metric">
+            <div class="num" data-count="40">0%</div>
+            <div class="label">Defects ↓</div>
+          </div>
+          <div class="metric">
+            <div class="num" data-count="50">0%</div>
+            <div class="label">Ops efficiency ↑</div>
+          </div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3 style="margin:0 0 8px">What I do</h3>
+        <ul class="list">
+          <li>Lead end‑to‑end delivery for mobile/web—planning, scoping, risk, execution, and release management.</li>
+          <li>Build high‑velocity teams via Agile, code standards, and CI/CD; improve release reliability and quality.</li>
+          <li>Design digital HR systems—competencies, onboarding, TNA, and KPI dashboards using Office 365 & HRIS.</li>
+          <li>Advise SMEs/startups on architecture, delivery models, and workflow automation; close 5‑figure contracts.</li>
+        </ul>
+        <div class="space"></div>
+        <div class="row">
+          <span class="pill">Based in Lahore • Open to Global Remote</span>
+          <span class="pill">6+ years • Cross‑functional Leader</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>About</h2>
+          <span class="muted">Delivery • People Ops • Automation</span>
+        </div>
+        <div class="grid grid-2">
+          <div class="card reveal">
+            <p>I help businesses streamline delivery, scale operations, and align execution with strategy across tech and people domains. My sweet spot is bridging engineering delivery with HR systems and digital transformation for SMEs and growing teams.</p>
+            <p>Recent highlights: <span class="emph">+30%</span> sprint velocity via Agile and CI/CD, <span class="emph">−40%</span> post‑release defects through code standards and QA, and <span class="emph">35–50%</span> admin efficiency gains through workflow automation.</p>
+            <p>Whether mentoring engineers or advising executives, I turn goals into roadmaps, roadmaps into systems, and systems into measurable outcomes.</p>
+            <div class="row">
+              <span class="pill">Consulting: Delivery Strategy, PMO, HR Systems</span>
+              <span class="pill">Leadership: Engineering Manager, Project Lead</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 style="margin-top:0">Core capabilities</h3>
+            <ul class="list">
+              <li><strong>Agile Delivery & Team Leadership:</strong> Sprint design, resourcing, retros, KPI tracking.</li>
+              <li><strong>Digital HR Transformation:</strong> TNA, competency frameworks, onboarding, HRIS workflows.</li>
+              <li><strong>Consulting & Advisory:</strong> Architecture guidance, CI/CD, PM tooling, client onboarding.</li>
+              <li><strong>Ops & Coaching:</strong> Hiring support, mentoring, conflict resolution, stakeholder alignment.</li>
+            </ul>
+            <div class="chips" aria-label="Tooling">
+              <span class="chip">Flutter</span><span class="chip">React/Node</span><span class="chip">TypeScript</span>
+              <span class="chip">Firebase</span><span class="chip">REST APIs</span><span class="chip">Jira</span>
+              <span class="chip">Office 365</span><span class="chip">HRIS</span><span class="chip">SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Engagements & services</h2>
+          <span class="muted">Direct to clients • Advisory • Fractional leadership</span>
+        </div>
+        <div class="grid grid-3">
+          <div class="card service reveal">
+            <div class="icon">🧭</div>
+            <div>
+              <h3 style="margin:2px 0 6px">Delivery strategy & PMO</h3>
+              <p class="muted">Roadmaps, governance, risk, and KPI frameworks that scale with your product and headcount.</p>
+            </div>
+          </div>
+          <div class="card service reveal">
+            <div class="icon">⚙️</div>
+            <div>
+              <h3 style="margin:2px 0 6px">Agile execution & CI/CD</h3>
+              <p class="muted">Scrum/Kanban, code standards, pipelines, and QA practices that raise velocity and quality.</p>
+            </div>
+          </div>
+          <div class="card service reveal">
+            <div class="icon">🧩</div>
+            <div>
+              <h3 style="margin:2px 0 6px">Digital HR transformation</h3>
+              <p class="muted">Competencies, TNA, onboarding, and HRIS automation using Office 365 and cloud tools.</p>
+            </div>
+          </div>
+          <div class="card service reveal">
+            <div class="icon">🏗️</div>
+            <div>
+              <h3 style="margin:2px 0 6px">Architecture & technical coaching</h3>
+              <p class="muted">Flutter/React stacks, API design, performance tuning, and DevEx improvements.</p>
+            </div>
+          </div>
+          <div class="card service reveal">
+            <div class="icon">🤝</div>
+            <div>
+              <h3 style="margin:2px 0 6px">Stakeholder facilitation</h3>
+              <p class="muted">Client workshops, proposals, and alignment from discovery to delivery.</p>
+            </div>
+          </div>
+          <div class="card service reveal">
+            <div class="icon">📊</div>
+            <div>
+              <h3 style="margin:2px 0 6px">KPI dashboards & analytics</h3>
+              <p class="muted">Live reporting for sprints, quality, and HR ops to drive decisions.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row right" style="margin-top:10px">
+          <a class="btn primary" href="mailto:burhanmujahid552@gmail.com?subject=Scope%20my%20engagement&body=Goals%3A%0AImpact%20metrics%3A%0ATimeline%3A">Scope my engagement</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey">
+      <div class="container">
+        <div class="section-title">
+          <h2>Journey</h2>
+          <span class="muted">From engineering to delivery and people systems</span>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Jan 2024 — Present</span><span>Remote • Lahore</span></div>
+            <div class="tl-role">Technical & Project Operations Lead — CodeTrail Innovations</div>
+            <ul class="list">
+              <li>Led end‑to‑end delivery for mobile/web; +<strong>30%</strong> velocity, −<strong>40%</strong> post‑release defects.</li>
+              <li>Instituted KPI dashboards, retros, and client comms; maintained <strong>95%+</strong> client satisfaction.</li>
+              <li>Aligned execution with strategy; scoped, resourced, and negotiated multi‑engagement contracts.</li>
+            </ul>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Sep 2023 — Oct 2024</span><span>On‑site • Lahore</span></div>
+            <div class="tl-role">Engineering Team Lead — Finjineers</div>
+            <ul class="list">
+              <li>Delivered GolferMVP (Flutter + Firebase + REST) with <strong>30% MoM</strong> user growth.</li>
+              <li>Raised quality via standards and QA; <strong>−35%</strong> critical bugs, <strong>+25%</strong> faster releases.</li>
+              <li>Supervised 5 engineers; backlog, reviews, stand‑ups, and stakeholder demos.</li>
+            </ul>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Feb 2023 — Sep 2024</span><span>Remote • Lahore</span></div>
+            <div class="tl-role">Software Engineer & Team Coordinator — TechSwivel</div>
+            <ul class="list">
+              <li>Promoted from intern to team coordinator; managed cross‑platform apps with Firebase/REST.</li>
+              <li>Cut rework <strong>20%</strong> via SDLC, documentation, and QA coordination.</li>
+              <li>Mentored juniors; led sprint planning and stakeholder reporting.</li>
+            </ul>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Jun 2022 — Present</span><span>Remote • Lahore</span></div>
+            <div class="tl-role">Consultant — Technical Solutions</div>
+            <ul class="list">
+              <li>Architecture advisory, code optimization, Agile coaching, and CI/CD automation for SMEs.</li>
+              <li>Led onboarding, timelines, QA; trained clients on adoption and analytics.</li>
+            </ul>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Mar 2022 — Present</span><span>Remote</span></div>
+            <div class="tl-role">Remote HR & Admin Manager — AGK Career Services</div>
+            <ul class="list">
+              <li>Secured five‑figure contracts via branded proposals and leadership programs.</li>
+              <li>Reduced hiring time <strong>35%</strong>; automated documentation in Office 365.</li>
+            </ul>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Apr 2020 — Dec 2024</span><span>Remote</span></div>
+            <div class="tl-role">HR Consultant — Digital Strategy (DET, UAE)</div>
+            <ul class="list">
+              <li>Built TNA and development tracking; optimized hybrid collaboration and documentation.</li>
+            </ul>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-meta"><span>Feb 2020 — Jan 2021</span><span>Remote</span></div>
+            <div class="tl-role">HR Systems Advisor — Citrus Bug Technolabs</div>
+            <ul class="list">
+              <li>Competency‑based hiring and policy frameworks; improved audit readiness and hiring efficiency.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cases">
+      <div class="container">
+        <div class="section-title">
+          <h2>Case studies & outcomes</h2>
+          <span class="muted">Selected, metric‑driven highlights</span>
+        </div>
+        <div class="grid grid-3">
+          <div class="card case reveal">
+            <div class="icon">🚀</div>
+            <div class="impact">Scaled delivery velocity by 30%</div>
+            <p class="muted">Introduced Scrum, CI/CD, and code reviews across a cross‑functional team. Result: faster sprints and lower defects.</p>
+            <div class="chips"><span class="chip">Scrum</span><span class="chip">CI/CD</span><span class="chip">Jira</span></div>
+          </div>
+          <div class="card case reveal">
+            <div class="icon">🛡️</div>
+            <div class="impact">Reduced critical bugs by 35%</div>
+            <p class="muted">Quality gates, peer reviews, and testing rhythms brought stability and sped up releases by 25%.</p>
+            <div class="chips"><span class="chip">QA</span><span class="chip">Standards</span><span class="chip">Automation</span></div>
+          </div>
+          <div class="card case reveal">
+            <div class="icon">📈</div>
+            <div class="impact">Ops efficiency +35–50%</div>
+            <p class="muted">Automated onboarding, documentation, scheduling, and reporting using Office 365 and HRIS.</p>
+            <div class="chips"><span class="chip">Office 365</span><span class="chip">HRIS</span><span class="chip">Workflows</span></div>
+          </div>
+          <div class="card case reveal">
+            <div class="icon">⛳</div>
+            <div class="impact">GolferMVP: 30% MoM growth</div>
+            <p class="muted">Performance tuning, UX optimization, and backend scaling for a high‑traffic Flutter app.</p>
+            <div class="chips"><span class="chip">Flutter</span><span class="chip">Firebase</span><span class="chip">REST</span></div>
+          </div>
+          <div class="card case reveal">
+            <div class="icon">🤝</div>
+            <div class="impact">95%+ client satisfaction</div>
+            <p class="muted">Transparent reporting, stakeholder demos, and expectation management across multiple engagements.</p>
+            <div class="chips"><span class="chip">Stakeholders</span><span class="chip">Demos</span><span class="chip">KPIs</span></div>
+          </div>
+          <div class="card case reveal">
+            <div class="icon">💼</div>
+            <div class="impact">Closed five‑figure contracts</div>
+            <p class="muted">Branded proposals, discovery workshops, and business‑aligned delivery plans for SMEs.</p>
+            <div class="chips"><span class="chip">Consulting</span><span class="chip">Proposals</span><span class="chip">Workshops</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-title">
+          <h2>Skills & tools</h2>
+          <span class="muted">What I lead with</span>
+        </div>
+        <div class="grid grid-3">
+          <div class="card reveal">
+            <h3 style="margin-top:0">Delivery & Ops</h3>
+            <div class="chips">
+              <span class="chip">Project Lifecycle</span><span class="chip">Risk Mitigation</span>
+              <span class="chip">PMO</span><span class="chip">Stakeholder Comms</span>
+              <span class="chip">KPIs & Reporting</span><span class="chip">Change Mgmt</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 style="margin-top:0">Engineering</h3>
+            <div class="chips">
+              <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">React</span><span class="chip">Node.js</span>
+              <span class="chip">TypeScript</span><span class="chip">Firebase</span><span class="chip">REST APIs</span><span class="chip">SQL</span>
+              <span class="chip">CI/CD</span><span class="chip">QA & Code Standards</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 style="margin-top:0">People & HR Tech</h3>
+            <div class="chips">
+              <span class="chip">HRIS</span><span class="chip">Office 365 Automation</span>
+              <span class="chip">TNA</span><span class="chip">Competency Frameworks</span>
+              <span class="chip">Onboarding</span><span class="chip">Talent Ops</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-title">
+          <h2>Education</h2>
+          <span class="muted">Foundations</span>
+        </div>
+        <div class="grid grid-2">
+          <div class="card reveal">
+            <h3 style="margin:4px 0">BSc Computer Science</h3>
+            <div class="muted">Lahore Garrison University</div>
+          </div>
+          <div class="card reveal">
+            <h3 style="margin:4px 0">FSc. Pre‑Engineering</h3>
+            <div class="muted">Fazaia Intermediate College</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <span class="muted">Let’s build something high‑velocity</span>
+        </div>
+        <div class="contact-grid">
+          <div class="card reveal">
+            <p><strong>Email:</strong> <a href="mailto:burhanmujahid552@gmail.com">burhanmujahid552@gmail.com</a></p>
+            <p><strong>Phone/WhatsApp:</strong> <a href="tel:+923099802459">+92 309 9802459</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/burhan-mujahid552/" target="_blank" rel="noopener">linkedin.com/in/burhan-mujahid552</a></p>
+            <p class="muted">Prefer async? Send a brief with goals, timeline, and success metrics—I’ll reply within 24 hours.</p>
+            <div class="row">
+              <a class="btn" href="mailto:burhanmujahid552@gmail.com?subject=Consulting%20Brief&body=Goals%3A%0ATimeline%3A%0ABudget%2FConstraints%3A%0ASuccess%20Metrics%3A">Send consulting brief</a>
+            </div>
+          </div>
+          <div class="card reveal">
+            <form class="form" id="contactForm">
+              <div class="row">
+                <input type="text" name="name" placeholder="Your name" required />
+                <input type="email" name="email" placeholder="Your email" required />
+              </div>
+              <input type="text" name="subject" placeholder="Subject" />
+              <textarea name="message" placeholder="Project goals, timeline, and desired outcomes…" required></textarea>
+              <div class="row right">
+                <button class="btn primary" type="submit">Send email</button>
+              </div>
+              <!-- <p class="muted" style="margin:6px 0 0">This opens your email client (no server needed).</p> -->
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row" style="justify-content:space-between;align-items:center">
+        <span>© <span id="year"></span> M. Burhan Mujahid</span>
+        <!-- <span class="muted">Built with HTML, CSS & JS • Dark‑mode ready</span> -->
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ====== Config ======
+    const CONTACT = {
+      email: "burhanmujahid552@gmail.com",
+      phone: "+923099802459",
+      linkedin: "https://www.linkedin.com/in/burhan-mujahid552/"
+    };
+
+    // ====== Theme Toggle ======
+    const root = document.documentElement;
+    const themeBtn = document.getElementById('themeToggle');
+    const THEME_KEY = 'pref-theme';
+    function setTheme(mode){
+      if(mode==='light'){root.style.colorScheme='light';document.body.classList.remove('dark')}
+      else{root.style.colorScheme='dark';document.body.classList.add('dark')}
+      localStorage.setItem(THEME_KEY, mode);
+    }
+    (function(){
+      const saved = localStorage.getItem(THEME_KEY);
+      if(saved){ setTheme(saved); }
+    })();
+    themeBtn.addEventListener('click', ()=>{
+      const saved = localStorage.getItem(THEME_KEY) || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      setTheme(saved==='dark'?'light':'dark');
+    });
+
+    // ====== Smooth scroll ======
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      })
+    });
+
+    // ====== Reveal on scroll ======
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      })
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    // ====== Counters ======
+    const counters = document.querySelectorAll('.metric .num');
+    const io2 = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          const el = entry.target;
+          const target = parseInt(el.dataset.count,10);
+          const dur = 900; const start = performance.now();
+          function tick(now){
+            const p = Math.min((now - start) / dur, 1);
+            const val = Math.floor(target * p);
+            el.textContent = val + '%';
+            if(p<1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+          io2.unobserve(el);
+        }
+      })
+    },{threshold:0.5});
+    counters.forEach(el=>io2.observe(el));
+
+    // ====== Mailto form ======
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const fd = new FormData(form);
+      const name = fd.get('name'); const email = fd.get('email');
+      const subject = fd.get('subject') || 'Project inquiry';
+      const message = fd.get('message');
+      const body = `Name: ${name}%0AEmail: ${email}%0A%0A${encodeURIComponent(message)}`;
+      window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${body}`;
+    });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Respect reduced motion
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+    }
+  </script>
+</body>
+</html>
