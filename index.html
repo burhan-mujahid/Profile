@@ -104,6 +104,60 @@
       border:1px solid var(--border);padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.06);
       font-weight:600;font-size:12px;color:var(--text)
     }
+    /* Mobile nav */
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .nav-inner {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+    border-top: 1px solid var(--border);
+    background: var(--card);
+    padding: 10px 0;
+    animation: slideDown 0.3s ease forwards;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 12px;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 24px;
+    margin-left: auto;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
     .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
     @media (max-width:540px){.metrics{grid-template-columns:1fr 1fr}}
     .metric{border:1px solid var(--border);border-radius:14px;padding:14px;background:rgba(255,255,255,0.05)}
@@ -176,27 +230,35 @@
   </script>
 </head>
 <body>
-  <nav class="nav">
-    <div class="container nav-inner">
-      <div class="brand">
-        <div class="logo">BM</div>
-        <h1>M. Burhan Mujahid</h1>
-      </div>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#services">Expertise</a>
-        <a href="#journey">Journey</a>
-        <a href="#cases">Case Studies</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <a class="btn" href="mailto:burhanmujahid552@gmail.com?subject=Consulting%20or%20Leadership%20Inquiry">Let’s talk</a>
-        <button class="" id="themeToggle" aria-label="Toggle theme"></button>
-      </div>
+<nav class="nav">
+  <div class="container nav-inner">
+    <div class="brand">
+      <div class="logo">BM</div>
+      <h1>M. Burhan Mujahid</h1>
     </div>
-  </nav>
+
+    <!-- Hamburger Toggle for Mobile -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <!-- Navigation Links -->
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Expertise</a>
+      <a href="#journey">Journey</a>
+      <a href="#cases">Case Studies</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- CTA + Theme -->
+    <div class="nav-actions">
+      <a class="btn" href="mailto:burhanmujahid552@gmail.com?subject=Consulting%20or%20Leadership%20Inquiry">Let’s talk</a>
+      <button class="btn" id="themeToggle" aria-label="Toggle theme">🌗</button>
+    </div>
+  </div>
+</nav>
+
 
   <header class="hero">
     <div class="container hero-grid">
@@ -577,6 +639,15 @@
       const saved = localStorage.getItem(THEME_KEY) || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       setTheme(saved==='dark'?'light':'dark');
     });
+
+    // Mobile nav toggle
+const navToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+navToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('show');
+});
+
 
     // ====== Smooth scroll ======
     document.querySelectorAll('a[href^="#"]').forEach(a=>{
